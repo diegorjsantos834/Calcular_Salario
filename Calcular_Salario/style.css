@@ -1,0 +1,55 @@
+body {
+    background-image: url(img/fundo.gif);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+h1 {
+    color: #DBF227;
+
+}
+
+
+.Card {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     
+     font-family: Arial;
+     width: 500px;
+     height: 300px;
+     background-color: #042940;
+     border: 2px solid;
+     border-color: #005C53;
+     border-radius: 20px;
+}
+
+.Card input {
+    margin-top: 10px;
+}
+
+.Card label {
+    color: white;
+}
+
+.button {
+  margin-top: 10px;
+  background-color: #005C53;
+  border: 2px solid;
+  border-color: #DBF227;
+  border-radius: 3px;
+  color: #DBF227;
+  cursor: pointer;
+  padding: px;
+
+}
